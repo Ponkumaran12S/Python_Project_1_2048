@@ -1,0 +1,9 @@
+About the game and action commands:
+
+Hi, this code is built with the help of some basic tools and packages that are available in python.
+
+The code creates a 4*4 matrix at the beginning and works with the same principles of the game: 2048.
+
+Initially an integer(2 or 4) is printed on a random cell of the matrix. Then the code asks for the direction to which the matrix should move and the corresponding character keys used are 'w' for moving upwards, 'd' for moving down, 'a' for moving left and 'd' for moving right. 
+
+You may press 'n' to stop the code while you are playing or you get a message "YOU WIN" once you reach the number 2048 in your 4*4 matrix.
